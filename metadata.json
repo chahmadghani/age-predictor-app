@@ -1,0 +1,6 @@
+{
+  "name": "Age Predictor App",
+  "description": "An AI-powered application that analyzes photos to estimate age, facial features, skin health, and visual vibes using Google Gemini 3.5.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
